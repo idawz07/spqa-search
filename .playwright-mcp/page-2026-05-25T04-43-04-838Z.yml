@@ -1,0 +1,430 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: K
+      - generic [ref=e6]:
+        - generic [ref=e7]: SPQA Technical Document Search
+        - generic [ref=e8]: Semantic search over 100,000+ Service Part Quality Assurance records
+    - generic [ref=e55]:
+      - generic [ref=e56]: Embedding
+      - generic [ref=e58]: Qdrant
+      - generic [ref=e60]: LLM
+  - generic [ref=e9]:
+    - complementary [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: Filters
+        - generic [ref=e13]:
+          - generic [ref=e14]: Model
+          - combobox [ref=e15] [cursor=pointer]:
+            - option "(All)" [selected]
+            - option "330M-1"
+            - option "830E-1"
+            - option "850B-00"
+            - option "930E-4-SE"
+            - option "930E-5"
+            - option "BR480RG-1"
+            - option "BR580JG-1"
+            - option "CK35-1"
+            - option "D155A-1"
+            - option "D155A-2"
+            - option "D155A-6"
+            - option "D155A-6R"
+            - option "D155AX-3"
+            - option "D155AX-6"
+            - option "D155AX-7"
+            - option "D155C-1"
+            - option "D275A-5R"
+            - option "D275AX-5"
+            - option "D375A-1"
+            - option "D375A-3"
+            - option "D375A-5"
+            - option "D375A-5D"
+            - option "D375A-8"
+            - option "D37E-2"
+            - option "D37EX-21"
+            - option "D41E-6"
+            - option "D41P-6"
+            - option "D45A-1"
+            - option "D475A-3"
+            - option "D475A-5"
+            - option "D475A-5E"
+            - option "D475A-8R"
+            - option "D50A-15"
+            - option "D50A-17"
+            - option "D53P-16"
+            - option "D55S-3"
+            - option "D57S-1"
+            - option "D58E-1"
+            - option "D58P-1B"
+            - option "D65E-12"
+            - option "D65EX-12"
+            - option "D65EX-15"
+            - option "D65EX-16"
+            - option "D65PX-15"
+            - option "D68E-1"
+            - option "D70LE-8"
+            - option "D80A-18"
+            - option "D80P-18"
+            - option "D85A-12"
+            - option "D85A-18"
+            - option "D85E-21"
+            - option "D85ESS-2A"
+            - option "D85EX-15"
+            - option "D85P-21"
+            - option "D85PX-15"
+            - option "EG300BS-5"
+            - option "GD28AC-1"
+            - option "GD555-3"
+            - option "GD650AW-2"
+            - option "GD655-3"
+            - option "GD655-3C"
+            - option "GD655-5"
+            - option "GD705A-4"
+            - option "GD750A-1"
+            - option "GD825A-2"
+            - option "GD955-7E0"
+            - option "HD1200-1"
+            - option "HD1500-7"
+            - option "HD1500-8"
+            - option "HD320-2"
+            - option "HD325-3"
+            - option "HD325-5"
+            - option "HD325-6"
+            - option "HD325-7"
+            - option "HD465-3"
+            - option "HD465-5"
+            - option "HD465-7"
+            - option "HD605-5"
+            - option "HD605-7"
+            - option "HD680-2"
+            - option "HD785-1"
+            - option "HD785-2"
+            - option "HD785-3"
+            - option "HD785-5"
+            - option "HD785-7"
+            - option "HM300-2"
+            - option "HM400-1"
+            - option "HM400-1L"
+            - option "HM400-2"
+            - option "HM400-3"
+            - option "JW210-1"
+            - option "MST500-1"
+            - option "PC10-6"
+            - option "PC100-5"
+            - option "PC110-1"
+            - option "PC1100-6"
+            - option "PC1100SP-6"
+            - option "PC120-3"
+            - option "PC120-5"
+            - option "PC120-6"
+            - option "PC1250-7"
+            - option "PC1250SP-7"
+            - option "PC130-7"
+            - option "PC130-8"
+            - option "PC138US-11"
+            - option "PC138US-8"
+            - option "PC138USLC-8"
+            - option "PC150-5"
+            - option "PC150LC-6"
+            - option "PC158USLC-2"
+            - option "PC160-7"
+            - option "PC160LC-7"
+            - option "PC1800-6"
+            - option "PC180NLC-7"
+            - option "PC200-6"
+            - option "PC200-7"
+            - option "PC200-8"
+            - option "PC200-8M"
+            - option "PC2000-8"
+            - option "PC200LC-6"
+            - option "PC200LC-7"
+            - option "PC210-5"
+            - option "PC210-6"
+            - option "PC210-7"
+            - option "PC210LC-11"
+            - option "PC210LC-3"
+            - option "PC210LC-6"
+            - option "PC210LC-7"
+            - option "PC220-6"
+            - option "PC220LC-7"
+            - option "PC220LC-8"
+            - option "PC228USLC-3"
+            - option "PC240-6"
+            - option "PC270LC-7"
+            - option "PC270LC-8"
+            - option "PC27R-8"
+            - option "PC290LC-11"
+            - option "PC300-3"
+            - option "PC300-5"
+            - option "PC300-6"
+            - option "PC300-6Z"
+            - option "PC300-7"
+            - option "PC300-8"
+            - option "PC3000-6"
+            - option "PC300LC-6"
+            - option "PC300LC-7"
+            - option "PC300LC-8"
+            - option "PC308USLC-3"
+            - option "PC30MR-2"
+            - option "PC340-6"
+            - option "PC340-7"
+            - option "PC340NLC-6"
+            - option "PC340NLC-7"
+            - option "PC350LC-8"
+            - option "PC35MR-1"
+            - option "PC35R-8"
+            - option "PC360LC-11"
+            - option "PC40-2"
+            - option "PC400-5"
+            - option "PC400-6"
+            - option "PC400-8"
+            - option "PC400LC-3"
+            - option "PC400LC-5"
+            - option "PC400LC-6"
+            - option "PC400LC-7"
+            - option "PC400LC-8"
+            - option "PC450-6"
+            - option "PC450-7"
+            - option "PC450LC-6"
+            - option "PC450LC-7E"
+            - option "PC450LC-8"
+            - option "PC45MRX-1"
+            - option "PC45R-8"
+            - option "PC500LC-10"
+            - option "PC50MR-2"
+            - option "PC60-2"
+            - option "PC60-7"
+            - option "PC600-1"
+            - option "PC600-6"
+            - option "PC600-7"
+            - option "PC600LC-6"
+            - option "PC600LC-7"
+            - option "PC600LC-8"
+            - option "PC650-1"
+            - option "PC650-3"
+            - option "PC650LC-11"
+            - option "PC650LC-5"
+            - option "PC650LC-8"
+            - option "PC750-6"
+            - option "PC750LC-6"
+            - option "PC75R-2"
+            - option "PC800-8"
+            - option "PC800LC-8"
+            - option "PC850-8R1"
+            - option "PC88MR-6"
+            - option "PC95-2"
+            - option "PW130-7"
+            - option "PW140-7"
+            - option "PW150ES-6"
+            - option "PW160-7"
+            - option "PW160-7-E0"
+            - option "PW170-6"
+            - option "PW170ES-6"
+            - option "PW180-7"
+            - option "PW200-7"
+            - option "PW220-7"
+            - option "PW95-2"
+            - option "SAA6D125E-5"
+            - option "SK07J-2"
+            - option "SK714-5"
+            - option "SK815-5"
+            - option "W170-1"
+            - option "WA120-3"
+            - option "WA1200-3"
+            - option "WA1200-6"
+            - option "WA150-5"
+            - option "WA180-1"
+            - option "WA180-3"
+            - option "WA180-3L"
+            - option "WA200-6"
+            - option "WA200PT-5"
+            - option "WA200PTL-5"
+            - option "WA200PZ-6"
+            - option "WA250-1"
+            - option "WA250-3"
+            - option "WA250-5"
+            - option "WA250PTL-5"
+            - option "WA270-7"
+            - option "WA320-1"
+            - option "WA320-3"
+            - option "WA320-5"
+            - option "WA320-6"
+            - option "WA320-8"
+            - option "WA380-1"
+            - option "WA380-3"
+            - option "WA380-5"
+            - option "WA380-6"
+            - option "WA380-7"
+            - option "WA40-1"
+            - option "WA420-3"
+            - option "WA430-6"
+            - option "WA450-1"
+            - option "WA450-2"
+            - option "WA450-3"
+            - option "WA450-5L"
+            - option "WA470-1"
+            - option "WA470-3"
+            - option "WA470-5"
+            - option "WA470-6A"
+            - option "WA480-5"
+            - option "WA500-1"
+            - option "WA500-3"
+            - option "WA500-3L"
+            - option "WA500-6"
+            - option "WA600-1"
+            - option "WA600-3"
+            - option "WA600-6"
+            - option "WA600-8"
+            - option "WA65-3"
+            - option "WA65-6"
+            - option "WA70-5"
+            - option "WA700-1"
+            - option "WA700-3"
+            - option "WA75-3"
+            - option "WA800-3"
+            - option "WA800-3E"
+            - option "WA90-3"
+            - option "WA900-3"
+            - option "WA95-3"
+            - option "WB140-2"
+            - option "WB140-2N"
+            - option "WB150PS-2"
+            - option "WB70A-1"
+            - option "WB93R-2"
+            - option "WB93R-5"
+            - option "WB93S-5"
+            - option "WB97S-2"
+            - option "WD900-3"
+        - generic [ref=e16]:
+          - generic [ref=e17]: Urgency
+          - combobox [ref=e18] [cursor=pointer]:
+            - option "(All)" [selected]
+            - 'option "1: Urgent + machine down"'
+            - 'option "2: Urgent"'
+            - 'option "3: Normal request"'
+        - generic [ref=e19]:
+          - generic [ref=e20]: Plant
+          - combobox [ref=e21] [cursor=pointer]:
+            - option "(All)" [selected]
+            - option "Awazu Plant (01)"
+            - option "Ibaraki Plant (29)"
+            - option "Osaka Plant (02)"
+            - option "PMO (Plant) (61)"
+        - generic [ref=e22]:
+          - generic [ref=e23]: Request Type
+          - combobox [ref=e24] [cursor=pointer]:
+            - option "(All)" [selected]
+            - 'option "1: General Inquiry"'
+            - 'option "2: Troubleshooting"'
+            - 'option "3: Performance/Specification"'
+            - 'option "4: Parts Specification/Material"'
+            - 'option "5: Parts number/Price registration"'
+            - 'option "6: Parts number/Code inquiry"'
+            - 'option "9: Others"'
+        - generic [ref=e25] [cursor=pointer]:
+          - checkbox "Only with reply" [checked] [ref=e26]
+          - text: Only with reply
+        - generic [ref=e27]:
+          - generic [ref=e28]: "Results: 15"
+          - slider [ref=e29]: "15"
+      - generic [ref=e32] [cursor=pointer]:
+        - 'checkbox "RAG: Generate answer with LLM" [ref=e33]'
+        - text: "RAG: Generate answer with LLM"
+    - main [ref=e34]:
+      - textbox "Describe the issue, part number, model, or question..." [ref=e36]: part number not available
+      - generic [ref=e63]:
+        - strong [ref=e64]: "15"
+        - text: results found
+      - generic [ref=e66] [cursor=pointer]:
+        - generic [ref=e67]:
+          - generic [ref=e68]: "2024100260"
+          - generic [ref=e69]: PW98MR-11E0
+        - generic [ref=e70]: 72%
+        - generic [ref=e71]: ▼
+      - generic [ref=e73] [cursor=pointer]:
+        - generic [ref=e74]:
+          - generic [ref=e75]: TPI-KILLT201901016
+          - generic [ref=e76]: PC71-7
+        - generic [ref=e77]: 72%
+        - generic [ref=e78]: ▼
+      - generic [ref=e80] [cursor=pointer]:
+        - generic [ref=e81]:
+          - generic [ref=e82]: TPI-CISKM201505001
+          - generic [ref=e83]: PC450LC-8
+        - generic [ref=e84]: 70%
+        - generic [ref=e85]: ▼
+      - generic [ref=e87] [cursor=pointer]:
+        - generic [ref=e88]:
+          - generic [ref=e89]: TPI-KUPIT200611019
+          - generic [ref=e90]: PC300-3
+        - generic [ref=e91]: 70%
+        - generic [ref=e92]: ▼
+      - generic [ref=e94] [cursor=pointer]:
+        - generic [ref=e95]:
+          - generic [ref=e96]: "2023070064"
+          - generic [ref=e97]: GD535-6
+        - generic [ref=e98]: 70%
+        - generic [ref=e99]: ▼
+      - generic [ref=e101] [cursor=pointer]:
+        - generic [ref=e102]:
+          - generic [ref=e103]: "2025030163"
+          - generic [ref=e104]: PC80MR-5E0
+        - generic [ref=e105]: 70%
+        - generic [ref=e106]: ▼
+      - generic [ref=e108] [cursor=pointer]:
+        - generic [ref=e109]:
+          - generic [ref=e110]: TPI-KUPDE201010001
+          - generic [ref=e111]: WA90-5
+        - generic [ref=e112]: 69%
+        - generic [ref=e113]: ▼
+      - generic [ref=e115] [cursor=pointer]:
+        - generic [ref=e116]:
+          - generic [ref=e117]: "2024050162"
+          - generic [ref=e118]: WH716-1
+        - generic [ref=e119]: 69%
+        - generic [ref=e120]: ▼
+      - generic [ref=e122] [cursor=pointer]:
+        - generic [ref=e123]:
+          - generic [ref=e124]: TPI-CISIN201901002
+          - generic [ref=e125]: WB97S-2
+        - generic [ref=e126]: 69%
+        - generic [ref=e127]: ▼
+      - generic [ref=e129] [cursor=pointer]:
+        - generic [ref=e130]:
+          - generic [ref=e131]: TPI-EUABE202301001
+          - generic [ref=e132]: PW118MR-11
+        - generic [ref=e133]: 69%
+        - generic [ref=e134]: ▼
+      - generic [ref=e136] [cursor=pointer]:
+        - generic [ref=e137]:
+          - generic [ref=e138]: "2024030246"
+          - generic [ref=e139]: PC205-10M0
+        - generic [ref=e140]: 69%
+        - generic [ref=e141]: ▼
+      - generic [ref=e143] [cursor=pointer]:
+        - generic [ref=e144]:
+          - generic [ref=e145]: TPI-EUGGB202204001
+          - generic [ref=e146]: PC360LCI-11
+        - generic [ref=e147]: 69%
+        - generic [ref=e148]: ▼
+      - generic [ref=e150] [cursor=pointer]:
+        - generic [ref=e151]:
+          - generic [ref=e152]: TPI-AFRSN200910001
+          - generic [ref=e153]: PC800-7
+        - generic [ref=e154]: 69%
+        - generic [ref=e155]: ▼
+      - generic [ref=e157] [cursor=pointer]:
+        - generic [ref=e158]:
+          - generic [ref=e159]: TPI-KUPIT200606011
+          - generic [ref=e160]: PW150-1
+        - generic [ref=e161]: 69%
+        - generic [ref=e162]: ▼
+      - generic [ref=e164] [cursor=pointer]:
+        - generic [ref=e165]:
+          - generic [ref=e166]: TPI-KUPGR200802001
+          - generic [ref=e167]: PC240-5
+        - generic [ref=e168]: 69%
+        - generic [ref=e169]: ▼
+  - contentinfo [ref=e52]:
+    - generic [ref=e53]: BGE-M3 (1024-dim) | Qdrant | FastAPI + React
+    - generic [ref=e54]: 2026-05-25

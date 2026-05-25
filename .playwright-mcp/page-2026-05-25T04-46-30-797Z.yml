@@ -1,0 +1,62 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: K
+      - generic [ref=e6]:
+        - generic [ref=e7]: SPQA Technical Document Search
+        - generic [ref=e8]: Semantic search over 100,000+ Service Part Quality Assurance records
+  - generic [ref=e9]:
+    - complementary [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: Filters
+        - generic [ref=e13]:
+          - generic [ref=e14]: Model
+          - combobox [ref=e15] [cursor=pointer]:
+            - option "(All)" [selected]
+        - generic [ref=e16]:
+          - generic [ref=e17]: Urgency
+          - combobox [ref=e18] [cursor=pointer]:
+            - option "(All)" [selected]
+        - generic [ref=e19]:
+          - generic [ref=e20]: Plant
+          - combobox [ref=e21] [cursor=pointer]:
+            - option "(All)" [selected]
+        - generic [ref=e22]:
+          - generic [ref=e23]: Request Type
+          - combobox [ref=e24] [cursor=pointer]:
+            - option "(All)" [selected]
+        - generic [ref=e25] [cursor=pointer]:
+          - checkbox "Only with reply" [checked] [ref=e26]
+          - text: Only with reply
+        - generic [ref=e27]:
+          - generic [ref=e28]: "Results: 15"
+          - slider [ref=e29]: "15"
+      - generic [ref=e32] [cursor=pointer]:
+        - 'checkbox "RAG: Generate answer with LLM" [ref=e33]'
+        - text: "RAG: Generate answer with LLM"
+    - main [ref=e34]:
+      - textbox "Describe the issue, part number, model, or question..." [ref=e36]
+      - generic [ref=e37]:
+        - generic [ref=e38]: Quick Queries
+        - generic [ref=e39]:
+          - button "🔍 part number not available" [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]: 🔍
+            - text: part number not available
+          - button "🔍 OEM part replacement" [ref=e42] [cursor=pointer]:
+            - generic [ref=e43]: 🔍
+            - text: OEM part replacement
+          - button "🔍 SAP master creation" [ref=e44] [cursor=pointer]:
+            - generic [ref=e45]: 🔍
+            - text: SAP master creation
+          - button "🔍 engine kit model" [ref=e46] [cursor=pointer]:
+            - generic [ref=e47]: 🔍
+            - text: engine kit model
+          - button "🔍 machine down urgent" [ref=e48] [cursor=pointer]:
+            - generic [ref=e49]: 🔍
+            - text: machine down urgent
+          - button "🔍 code 016 correct" [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]: 🔍
+            - text: code 016 correct
+  - contentinfo [ref=e52]:
+    - generic [ref=e53]: BGE-M3 (1024-dim) | Qdrant | FastAPI + React
+    - generic [ref=e54]: 2026-05-25

@@ -1,0 +1,551 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: K
+      - generic [ref=e6]:
+        - generic [ref=e7]: SPQA Technical Document Search
+        - generic [ref=e8]: Semantic search over 100,000+ Service Part Quality Assurance records
+    - generic [ref=e55]:
+      - generic [ref=e56]: Embedding
+      - generic [ref=e58]: Qdrant
+      - generic [ref=e60]: LLM
+  - generic [ref=e9]:
+    - complementary [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: Filters
+        - generic [ref=e13]:
+          - generic [ref=e14]: Model
+          - combobox [ref=e15] [cursor=pointer]:
+            - option "(All)" [selected]
+            - option "330M-1"
+            - option "830E-1"
+            - option "850B-00"
+            - option "930E-4-SE"
+            - option "930E-5"
+            - option "BR480RG-1"
+            - option "BR580JG-1"
+            - option "CK35-1"
+            - option "D155A-1"
+            - option "D155A-2"
+            - option "D155A-6"
+            - option "D155A-6R"
+            - option "D155AX-3"
+            - option "D155AX-6"
+            - option "D155AX-7"
+            - option "D155C-1"
+            - option "D275A-5R"
+            - option "D275AX-5"
+            - option "D375A-1"
+            - option "D375A-3"
+            - option "D375A-5"
+            - option "D375A-5D"
+            - option "D375A-8"
+            - option "D37E-2"
+            - option "D37EX-21"
+            - option "D41E-6"
+            - option "D41P-6"
+            - option "D45A-1"
+            - option "D475A-3"
+            - option "D475A-5"
+            - option "D475A-5E"
+            - option "D475A-8R"
+            - option "D50A-15"
+            - option "D50A-17"
+            - option "D53P-16"
+            - option "D55S-3"
+            - option "D57S-1"
+            - option "D58E-1"
+            - option "D58P-1B"
+            - option "D65E-12"
+            - option "D65EX-12"
+            - option "D65EX-15"
+            - option "D65EX-16"
+            - option "D65PX-15"
+            - option "D68E-1"
+            - option "D70LE-8"
+            - option "D80A-18"
+            - option "D80P-18"
+            - option "D85A-12"
+            - option "D85A-18"
+            - option "D85E-21"
+            - option "D85ESS-2A"
+            - option "D85EX-15"
+            - option "D85P-21"
+            - option "D85PX-15"
+            - option "EG300BS-5"
+            - option "GD28AC-1"
+            - option "GD555-3"
+            - option "GD650AW-2"
+            - option "GD655-3"
+            - option "GD655-3C"
+            - option "GD655-5"
+            - option "GD705A-4"
+            - option "GD750A-1"
+            - option "GD825A-2"
+            - option "GD955-7E0"
+            - option "HD1200-1"
+            - option "HD1500-7"
+            - option "HD1500-8"
+            - option "HD320-2"
+            - option "HD325-3"
+            - option "HD325-5"
+            - option "HD325-6"
+            - option "HD325-7"
+            - option "HD465-3"
+            - option "HD465-5"
+            - option "HD465-7"
+            - option "HD605-5"
+            - option "HD605-7"
+            - option "HD680-2"
+            - option "HD785-1"
+            - option "HD785-2"
+            - option "HD785-3"
+            - option "HD785-5"
+            - option "HD785-7"
+            - option "HM300-2"
+            - option "HM400-1"
+            - option "HM400-1L"
+            - option "HM400-2"
+            - option "HM400-3"
+            - option "JW210-1"
+            - option "MST500-1"
+            - option "PC10-6"
+            - option "PC100-5"
+            - option "PC110-1"
+            - option "PC1100-6"
+            - option "PC1100SP-6"
+            - option "PC120-3"
+            - option "PC120-5"
+            - option "PC120-6"
+            - option "PC1250-7"
+            - option "PC1250SP-7"
+            - option "PC130-7"
+            - option "PC130-8"
+            - option "PC138US-11"
+            - option "PC138US-8"
+            - option "PC138USLC-8"
+            - option "PC150-5"
+            - option "PC150LC-6"
+            - option "PC158USLC-2"
+            - option "PC160-7"
+            - option "PC160LC-7"
+            - option "PC1800-6"
+            - option "PC180NLC-7"
+            - option "PC200-6"
+            - option "PC200-7"
+            - option "PC200-8"
+            - option "PC200-8M"
+            - option "PC2000-8"
+            - option "PC200LC-6"
+            - option "PC200LC-7"
+            - option "PC210-5"
+            - option "PC210-6"
+            - option "PC210-7"
+            - option "PC210LC-11"
+            - option "PC210LC-3"
+            - option "PC210LC-6"
+            - option "PC210LC-7"
+            - option "PC220-6"
+            - option "PC220LC-7"
+            - option "PC220LC-8"
+            - option "PC228USLC-3"
+            - option "PC240-6"
+            - option "PC270LC-7"
+            - option "PC270LC-8"
+            - option "PC27R-8"
+            - option "PC290LC-11"
+            - option "PC300-3"
+            - option "PC300-5"
+            - option "PC300-6"
+            - option "PC300-6Z"
+            - option "PC300-7"
+            - option "PC300-8"
+            - option "PC3000-6"
+            - option "PC300LC-6"
+            - option "PC300LC-7"
+            - option "PC300LC-8"
+            - option "PC308USLC-3"
+            - option "PC30MR-2"
+            - option "PC340-6"
+            - option "PC340-7"
+            - option "PC340NLC-6"
+            - option "PC340NLC-7"
+            - option "PC350LC-8"
+            - option "PC35MR-1"
+            - option "PC35R-8"
+            - option "PC360LC-11"
+            - option "PC40-2"
+            - option "PC400-5"
+            - option "PC400-6"
+            - option "PC400-8"
+            - option "PC400LC-3"
+            - option "PC400LC-5"
+            - option "PC400LC-6"
+            - option "PC400LC-7"
+            - option "PC400LC-8"
+            - option "PC450-6"
+            - option "PC450-7"
+            - option "PC450LC-6"
+            - option "PC450LC-7E"
+            - option "PC450LC-8"
+            - option "PC45MRX-1"
+            - option "PC45R-8"
+            - option "PC500LC-10"
+            - option "PC50MR-2"
+            - option "PC60-2"
+            - option "PC60-7"
+            - option "PC600-1"
+            - option "PC600-6"
+            - option "PC600-7"
+            - option "PC600LC-6"
+            - option "PC600LC-7"
+            - option "PC600LC-8"
+            - option "PC650-1"
+            - option "PC650-3"
+            - option "PC650LC-11"
+            - option "PC650LC-5"
+            - option "PC650LC-8"
+            - option "PC750-6"
+            - option "PC750LC-6"
+            - option "PC75R-2"
+            - option "PC800-8"
+            - option "PC800LC-8"
+            - option "PC850-8R1"
+            - option "PC88MR-6"
+            - option "PC95-2"
+            - option "PW130-7"
+            - option "PW140-7"
+            - option "PW150ES-6"
+            - option "PW160-7"
+            - option "PW160-7-E0"
+            - option "PW170-6"
+            - option "PW170ES-6"
+            - option "PW180-7"
+            - option "PW200-7"
+            - option "PW220-7"
+            - option "PW95-2"
+            - option "SAA6D125E-5"
+            - option "SK07J-2"
+            - option "SK714-5"
+            - option "SK815-5"
+            - option "W170-1"
+            - option "WA120-3"
+            - option "WA1200-3"
+            - option "WA1200-6"
+            - option "WA150-5"
+            - option "WA180-1"
+            - option "WA180-3"
+            - option "WA180-3L"
+            - option "WA200-6"
+            - option "WA200PT-5"
+            - option "WA200PTL-5"
+            - option "WA200PZ-6"
+            - option "WA250-1"
+            - option "WA250-3"
+            - option "WA250-5"
+            - option "WA250PTL-5"
+            - option "WA270-7"
+            - option "WA320-1"
+            - option "WA320-3"
+            - option "WA320-5"
+            - option "WA320-6"
+            - option "WA320-8"
+            - option "WA380-1"
+            - option "WA380-3"
+            - option "WA380-5"
+            - option "WA380-6"
+            - option "WA380-7"
+            - option "WA40-1"
+            - option "WA420-3"
+            - option "WA430-6"
+            - option "WA450-1"
+            - option "WA450-2"
+            - option "WA450-3"
+            - option "WA450-5L"
+            - option "WA470-1"
+            - option "WA470-3"
+            - option "WA470-5"
+            - option "WA470-6A"
+            - option "WA480-5"
+            - option "WA500-1"
+            - option "WA500-3"
+            - option "WA500-3L"
+            - option "WA500-6"
+            - option "WA600-1"
+            - option "WA600-3"
+            - option "WA600-6"
+            - option "WA600-8"
+            - option "WA65-3"
+            - option "WA65-6"
+            - option "WA70-5"
+            - option "WA700-1"
+            - option "WA700-3"
+            - option "WA75-3"
+            - option "WA800-3"
+            - option "WA800-3E"
+            - option "WA90-3"
+            - option "WA900-3"
+            - option "WA95-3"
+            - option "WB140-2"
+            - option "WB140-2N"
+            - option "WB150PS-2"
+            - option "WB70A-1"
+            - option "WB93R-2"
+            - option "WB93R-5"
+            - option "WB93S-5"
+            - option "WB97S-2"
+            - option "WD900-3"
+        - generic [ref=e16]:
+          - generic [ref=e17]: Urgency
+          - combobox [ref=e18] [cursor=pointer]:
+            - option "(All)" [selected]
+            - 'option "1: Urgent + machine down"'
+            - 'option "2: Urgent"'
+            - 'option "3: Normal request"'
+        - generic [ref=e19]:
+          - generic [ref=e20]: Plant
+          - combobox [ref=e21] [cursor=pointer]:
+            - option "(All)" [selected]
+            - option "Awazu Plant (01)"
+            - option "Ibaraki Plant (29)"
+            - option "Osaka Plant (02)"
+            - option "PMO (Plant) (61)"
+        - generic [ref=e22]:
+          - generic [ref=e23]: Request Type
+          - combobox [ref=e24] [cursor=pointer]:
+            - option "(All)" [selected]
+            - 'option "1: General Inquiry"'
+            - 'option "2: Troubleshooting"'
+            - 'option "3: Performance/Specification"'
+            - 'option "4: Parts Specification/Material"'
+            - 'option "5: Parts number/Price registration"'
+            - 'option "6: Parts number/Code inquiry"'
+            - 'option "9: Others"'
+        - generic [ref=e25] [cursor=pointer]:
+          - checkbox "Only with reply" [checked] [ref=e26]
+          - text: Only with reply
+        - generic [ref=e27]:
+          - generic [ref=e28]: "Results: 15"
+          - slider [ref=e29]: "15"
+      - generic [ref=e32] [cursor=pointer]:
+        - 'checkbox "RAG: Generate answer with LLM" [ref=e33]'
+        - text: "RAG: Generate answer with LLM"
+    - main [ref=e34]:
+      - textbox "Describe the issue, part number, model, or question..." [ref=e36]: part number not available
+      - generic [ref=e63]:
+        - strong [ref=e64]: "15"
+        - text: results found
+      - generic [ref=e65]:
+        - generic [ref=e66] [cursor=pointer]:
+          - generic [ref=e67]:
+            - generic [ref=e68]: TPI-KLC18200709001
+            - generic [ref=e69]: PC200-8
+          - generic [ref=e70]: 73%
+          - button "Details" [ref=e71]
+          - generic [ref=e72]: ▼
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - generic [ref=e75]: "Serial: -"
+            - generic [ref=e76]: "Type: 6: Parts number/Code inquiry"
+            - generic [ref=e77]: "Urgency: 3: Normal request"
+            - generic [ref=e78]: "Plant: -"
+            - generic [ref=e79]: "Status: Inactive"
+          - generic [ref=e80]:
+            - generic [ref=e81]: "Question:"
+            - generic [ref=e82]: "We need the parts to repair Swing Motor and parts are coded as not supplied... Why are the parts to repair not supplied? Customer wants an explanation why we can't supply these parts for repair... Please check to see if maybe they are supplied and are just coded incorrectly in the system... Please advise as soon as possible if the parts can be ordered... / Parts Info: 706-7G-91441 plate, 706-7G-91450 disc, 702-75-11140 SPRING, 709-70-71610 Seal, 702-15-71130 spring"
+          - generic [ref=e83]:
+            - generic [ref=e84]: "Reply:"
+            - generic [ref=e85]: 1.Interchangeable Code of following Parts Number will be revised on Sep. 25. ①706-7G-91441 PLATE and 706-7G-91450 DISC：INT CD ０１１→０２２ ②702-15-71130 SPRING ：INT CD ０１０→blank 2. About 702-75-11140 SPRING, this parts can't be supplied alone. Because depending on production unevenness, relief pressure of Valve Ass'y varies. 3. About 709-70-71610 SEAL, this parts can't be supplied alone because of the quality guarantee about the assembling. Regards.
+      - generic [ref=e86]:
+        - generic [ref=e87] [cursor=pointer]:
+          - generic [ref=e88]:
+            - generic [ref=e89]: TPI-KUPIT201304006
+            - generic [ref=e90]: D31S-15
+          - generic [ref=e91]: 72%
+          - button "Details" [ref=e92]
+          - generic [ref=e93]: ▼
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: "Serial: 18662"
+            - generic [ref=e97]: "Type: 6: Parts number/Code inquiry"
+            - generic [ref=e98]: "Urgency: 3: Normal request"
+            - generic [ref=e99]: "Plant: -"
+            - generic [ref=e100]: "Status: Inactive"
+          - generic [ref=e101]:
+            - generic [ref=e102]: "Question:"
+            - generic [ref=e103]: "The p/n 6130-11-6212 has code 020, not suppliable part. Do you have an alternative item ? / Parts Info: 6130-11-6212 SIDE PLATE"
+          - generic [ref=e104]:
+            - generic [ref=e105]: "Reply:"
+            - generic [ref=e106]: WE ARE SORRY, YOUR REQUEST PART WILL NOT BE ABLE TO NEWLY MANUFACTURE ANYMORE BECAUSE OF TOO OLD(ALREADY PAST OVER 35 YEARS SINCE LAST MACHINE PRODUCTION). AND ALSO WE DON'T HAVE AN ALTERNATIVE PART FOR IT. BEST REGARDS,
+      - generic [ref=e107]:
+        - generic [ref=e108] [cursor=pointer]:
+          - generic [ref=e109]:
+            - generic [ref=e110]: TPI-KPCCO201406001
+            - generic [ref=e111]: PC100N-6
+          - generic [ref=e112]: 72%
+          - button "Details" [ref=e113]
+          - generic [ref=e114]: ▼
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: "Serial: 1186"
+            - generic [ref=e118]: "Type: 9: Others"
+            - generic [ref=e119]: "Urgency: 3: Normal request"
+            - generic [ref=e120]: "Plant: -"
+            - generic [ref=e121]: "Status: Inactive"
+          - generic [ref=e122]:
+            - generic [ref=e123]: "Question:"
+            - generic [ref=e124]: Could you please kindly give us the correct part no. that not indicate in the parts book? (see the items that under red lines) Ps. I can't find any parts book of this machine model and S/N on CSS net.
+          - generic [ref=e125]:
+            - generic [ref=e126]: "Reply:"
+            - generic [ref=e127]: Thank you for your inquiry． These parts (☆ marked）are not available of single supply for keeping products quality, So we can't tell the part no. ※FIG Y1600-09A0A（Page 4 of attached file） index 7 of underlined is not ☆ marked, So its available of single supply. / お問い合わせありがとうございます。 これらの部品（☆印）は、品質上の理由から単品補給不可部品となっており、 品番をお伝えすることができません。よろしくお願いいたします。 ※FIG Y1600-09A0A（添付ファイルの４ページ目） の下線がついたindex7は、☆印がないので、単品補給可能です。
+      - generic [ref=e128]:
+        - generic [ref=e129] [cursor=pointer]:
+          - generic [ref=e130]:
+            - generic [ref=e131]: TPI-KILLT201406012
+            - generic [ref=e132]: D475A-1
+          - generic [ref=e133]: 72%
+          - button "Details" [ref=e134]
+          - generic [ref=e135]: ▼
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - generic [ref=e138]: "Serial: 10031"
+            - generic [ref=e139]: "Type: 6: Parts number/Code inquiry"
+            - generic [ref=e140]: "Urgency: 3: Normal request"
+            - generic [ref=e141]: "Plant: -"
+            - generic [ref=e142]: "Status: Inactive"
+          - generic [ref=e143]:
+            - generic [ref=e144]: "Question:"
+            - generic [ref=e145]: "Pwins shows parts no has an Interchangability code of 020-Not supply part. But customer wants to repair his machine.so please confirm supliability or a Higher assy part no. / Parts Info: 6164-31-7100 Gear Assy, 6164-61-1610 Gear"
+          - generic [ref=e146]:
+            - generic [ref=e147]: "Reply:"
+            - generic [ref=e148]: WE ARE SORRY, YOUR REQUEST PART WILL NOT BE ABLE TO NEWLY MANUFACTURE ANYMORE BECAUSE OF TOO OLD(ALREADY PAST OVER 19 YEARS SINCE LAST MACHINE PRODUCTION, AND WE HAVEN'T RECEIPT THE ORDER OF THIS PART SINCE 1998/JUN. ). AND ALSO WE DON'T HAVE AN ALTERNATIVE PART FOR IT. BEST REGARDS,
+      - generic [ref=e149]:
+        - generic [ref=e150] [cursor=pointer]:
+          - generic [ref=e151]:
+            - generic [ref=e152]: "2025110207"
+            - generic [ref=e153]: PC650LC-11
+          - generic [ref=e154]: 71%
+          - button "Details" [ref=e155]
+          - generic [ref=e156]: ▼
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - generic [ref=e159]: "Serial: 80435"
+            - generic [ref=e160]: "Type: 4: Parts Specification/Material"
+            - generic [ref=e161]: "Urgency: 2: Urgent"
+            - generic [ref=e162]: "Plant: Osaka Plant (02)"
+            - generic [ref=e163]: "Status: Inactive"
+          - generic [ref=e164]:
+            - generic [ref=e165]: "Question:"
+            - generic [ref=e166]: Will you please provide the part number to the door to the right of steps on the revolving frame. Please see attachments. <KLTD Service> We can confirm that this part is not shown on Parts Book. 宜しくお願い致します。
+          - generic [ref=e167]:
+            - generic [ref=e168]: "Reply:"
+            - generic [ref=e169]: According to our research, the damaged part is a section of tthe revolving frame. There are no replacement parts available. Basically, we can only provide items that have part numbers listed in the parts catalog. There is no part number listed for the damaged section, we can't suply it.
+      - generic [ref=e170]:
+        - generic [ref=e171] [cursor=pointer]:
+          - generic [ref=e172]:
+            - generic [ref=e173]: TPI-NSKCS200610008
+            - generic [ref=e174]: WS16-2
+          - generic [ref=e175]: 71%
+          - button "Details" [ref=e176]
+          - generic [ref=e177]: ▼
+        - generic [ref=e178]:
+          - generic [ref=e179]: "Reply:"
+          - generic [ref=e180]: This parts number is registered. However it seems not to be supplied. Because it is very old such as assembly parts are put code 020. / 品番登録されましたが、アッセ...
+      - generic [ref=e181]:
+        - generic [ref=e182] [cursor=pointer]:
+          - generic [ref=e183]:
+            - generic [ref=e184]: "2025060023"
+            - generic [ref=e185]: PC136-7
+          - generic [ref=e186]: 71%
+          - button "Details" [ref=e187]
+          - generic [ref=e188]: ▼
+        - generic [ref=e189]:
+          - generic [ref=e190]: "Reply:"
+          - generic [ref=e191]: Dear Sir, Please refer the attachment for the alternate PN Thanks & Regards KIPL-Design
+      - generic [ref=e192]:
+        - generic [ref=e193] [cursor=pointer]:
+          - generic [ref=e194]:
+            - generic [ref=e195]: "2025090314"
+            - generic [ref=e196]: PC170LC-11E0
+          - generic [ref=e197]: 71%
+          - button "Details" [ref=e198]
+          - generic [ref=e199]: ▼
+        - generic [ref=e200]:
+          - generic [ref=e201]: "Reply:"
+          - generic [ref=e202]: Part has been registered.
+      - generic [ref=e203]:
+        - generic [ref=e204] [cursor=pointer]:
+          - generic [ref=e206]: TPI-USAHQ200401018
+          - generic [ref=e207]: 71%
+          - button "Details" [ref=e208]
+          - generic [ref=e209]: ▼
+        - generic [ref=e210]:
+          - generic [ref=e211]: "Reply:"
+          - generic [ref=e212]: Because the original manufacturer has already declared the formal production stop, Parts Operation Center has NO means to restart providing it. Concer...
+      - generic [ref=e213]:
+        - generic [ref=e214] [cursor=pointer]:
+          - generic [ref=e215]:
+            - generic [ref=e216]: "2025040357"
+            - generic [ref=e217]: PC200LC-7
+          - generic [ref=e218]: 71%
+          - button "Details" [ref=e219]
+          - generic [ref=e220]: ▼
+        - generic [ref=e221]:
+          - generic [ref=e222]: "Reply:"
+          - generic [ref=e223]: We will send you the parts list for 6738-SE-0011 SHORT BLOCK.
+      - generic [ref=e224]:
+        - generic [ref=e225] [cursor=pointer]:
+          - generic [ref=e226]:
+            - generic [ref=e227]: "2022090066"
+            - generic [ref=e228]: WA470-5
+          - generic [ref=e229]: 71%
+          - button "Details" [ref=e230]
+          - generic [ref=e231]: ▼
+        - generic [ref=e232]:
+          - generic [ref=e233]: "Reply:"
+          - generic [ref=e234]: Part number is available as you can see in attachment. single parts (only nob) is not available. thanks
+      - generic [ref=e235]:
+        - generic [ref=e236] [cursor=pointer]:
+          - generic [ref=e237]:
+            - generic [ref=e238]: TPI-DUBKW201506001
+            - generic [ref=e239]: PC800LC-8
+          - generic [ref=e240]: 71%
+          - button "Details" [ref=e241]
+          - generic [ref=e242]: ▼
+        - generic [ref=e243]:
+          - generic [ref=e244]: "Reply:"
+          - generic [ref=e245]: we will check and reply
+      - generic [ref=e246]:
+        - generic [ref=e247] [cursor=pointer]:
+          - generic [ref=e249]: TPI-USAHQ200103015
+          - generic [ref=e250]: 71%
+          - button "Details" [ref=e251]
+          - generic [ref=e252]: ▼
+        - generic [ref=e253]:
+          - generic [ref=e254]: "Reply:"
+          - generic [ref=e255]: Our supplier can't product this part anymore because of old model, that is the reason it code 020. We have 3 pcs in stock, If you want less then 3 pcs...
+      - generic [ref=e256]:
+        - generic [ref=e257] [cursor=pointer]:
+          - generic [ref=e258]:
+            - generic [ref=e259]: TPI-RUK99200605001
+            - generic [ref=e260]: EG80-1
+          - generic [ref=e261]: 71%
+          - button "Details" [ref=e262]
+          - generic [ref=e263]: ▼
+        - generic [ref=e264]:
+          - generic [ref=e265]: "Reply:"
+          - generic [ref=e266]: Code 020 can not be removed. Because of it is no longer produce. And also there is no alternative parts. Please try to manufacture it locally with tec...
+      - generic [ref=e267]:
+        - generic [ref=e268] [cursor=pointer]:
+          - generic [ref=e269]:
+            - generic [ref=e270]: TPI-KUPIS200610005
+            - generic [ref=e271]: D85A-21
+          - generic [ref=e272]: 71%
+          - button "Details" [ref=e273]
+          - generic [ref=e274]: ▼
+        - generic [ref=e275]:
+          - generic [ref=e276]: "Reply:"
+          - generic [ref=e277]: Non suppliable code was installed due that local supplier stopped production of this part, wr have changed supplier to Japan. Character code 010 is re...
+  - contentinfo [ref=e52]:
+    - generic [ref=e53]: BGE-M3 (1024-dim) | Qdrant | FastAPI + React
+    - generic [ref=e54]: 2026-05-25
